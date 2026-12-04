@@ -47,6 +47,15 @@
       "ai": [],
       "img": "img/w5.png",
       "url": "https://metric-dictionary-beta.vercel.app/"
+    },
+    {
+      "week": 6,
+      "title": "PPT 양식 명세서 추출기",
+      "line": "회사 PPT 양식을 올리면 슬라이드 크기·테마 색과 글꼴·자리표시자·로고·꼬리말을 뽑아, 다른 AI가 양식대로 장표를 만들 수 있는 마크다운 명세서로 내려받게 합니다",
+      "judgment": "꼬리말과 쪽 번호는 자리표시자가 아니라 장표마다 텍스트 상자로 그려져 있었다(6장에 12개, 자리표시자 0개). 자리표시자만 읽으면 모든 장표에서 빠지므로, 여러 장에 같은 자리로 되풀이되는 요소를 찾아 꼬리말·쪽 번호로 적게 했다",
+      "ai": ["Claude Code", "Vercel"],
+      "img": "img/w6.png",
+      "url": "https://ppt-spec.vercel.app/"
     }
   ],
   "proposal": null
